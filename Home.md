@@ -1,4 +1,4 @@
-<h1 align="center">📙 Playstation Home Reward Database for Destination Home Online</h1>
+<h1 align="center">Playstation Home Reward Database for Destination Home Online</h1>
 
 
 
