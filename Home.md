@@ -20,5 +20,5 @@
             alt="Follow us on YouTube"></a>
 </p>
 
-★ | Welcome to the official reward database which can be used as a resource for the [Destination Home Online Services]().
+★ | Welcome to the official reward database which can be used as a resource for the [Destination Home Online Revival Servers/Services](https://github.com/DestinationHome/Destination-Home-Online).
 :---: | :---
