@@ -1,11 +1,13 @@
 <h1 align="center">📙 Playstation Home Reward Database for Destination Home Online</h1>
 
+
+
 <p align="center">
  <a href="https://discord.gg/QguSBT3"><img src="https://img.shields.io/badge/Discord-Destination%20Home-%235865F2"></a>
     <a href="https://github.com/DestinationHome/Destination-Home-Online/graphs/contributors" alt="Contributors">
-        <img src="https://img.shields.io/github/contributors/DestinationHome/Destination-Home-Online" /></a>
-    <a href="https://github.com/DestinationHome/Destination-Home-Online/stargazers">
-         <img src="https://img.shields.io/github/stars/DestinationHome/Destination-Home-Online"
+        <img src="https://img.shields.io/github/contributors/NagatoDEV/PlayStation-Home-Rewards-Archive" /></a>
+    <a href="https://github.com/NagatoDEV/PlayStation-Home-Rewards-Archive/stargazers">
+         <img src="https://img.shields.io/github/stars/NagatoDEV/PlayStation-Home-Rewards-Archive"
             alt="Github Star Tracker"></a>
   <a href="https://twitter.com/destinpshome?lang=en">
         <img src="https://img.shields.io/twitter/follow/DestinPsHome?style=social&logo=twitter"
