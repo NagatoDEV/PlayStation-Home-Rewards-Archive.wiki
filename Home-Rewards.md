@@ -1,6 +1,8 @@
 # This wiki page will detail which Home Rewards can be earned in Public Spaces.
 
-# <h1 align="center">2nd Anniversary Event</h1>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/67494727/170846651-37dd3057-c183-449b-8ba9-66a9c8c65712.png">
+</p>
 
 <div align="center">
 <table>
