@@ -59,7 +59,7 @@
    <tr>
         <th>Big Daddy Costume</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/170877762-d4e7ca08-045b-479f-a718-8fb9bf24064d.png"/></td>
-        <th>Pre-order the SE version of Bioshock 2.</th>
+        <th>How to unlock: Pre-order the SE version of Bioshock 2.</th>
     </tr>
 </table>
 
