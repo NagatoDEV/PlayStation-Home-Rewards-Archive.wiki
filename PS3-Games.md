@@ -192,8 +192,6 @@
     </tr>
 </table>
 
-
-
 - Dead to Rights Retribution
 
 - Disgaea 3
@@ -215,8 +213,6 @@
     </tr>
 </table>
 
-
-
 - Magic The Gathering
 
 - Mega Man 10
@@ -230,6 +226,33 @@
 - Red Dead Redemption
 
 - Sega Bass Fishing
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>SEGA Bass Fishing Trophy Plaque/th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171030593-6725279e-3a6d-482c-8112-f04206457be2.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play.</th>
+        <th>Wall Hangings.</th>
+    </tr>
+   <tr>
+        <th>Vintage SEGA Bass Fishing Tee (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171030851-6a18cde5-5102-4633-83b2-37e109be6293.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play.</th>
+        <th>Null</th>
+    </tr>
+   <tr>
+        <th>Vintage SEGA Bass Fishing Tee (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171030904-da11957b-a747-48e1-8a2f-90f253401a67.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play.</th>
+        <th>Null</th>
+    </tr>
+</table>
 
 - Singstar
 
@@ -261,7 +284,6 @@
         <th>How to unlock: Unlock the SingStar game Trophy "window Shopper" by making a visit to the SingStore to be awarded with the Female Window Shopper T-shirt.</th>
     </tr>
 </table>
-
 
 - Sonic Adventure
 
@@ -347,6 +369,30 @@
 - Time Crisis: Razing Storm
 
 - Tomb Raider Trilogy
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Lara Croft - Underworld Jungle Outfit [Bpdy] (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171032240-d2dbc99e-af18-45fb-997f-f580a52ca1d6.png"/></td>
+        <th>Load up Tomb Raider Trilogy, once the game is loaded you may quit and enter Home to be rewarded with the items.</th>
+    </tr>
+   <tr>
+        <th>Lara Croft - Underword Jungle Outfit [Hands] (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171032533-4d2515bd-602a-4bdc-a02c-985de227c80c.png"/></td>
+        <th>Load up Tomb Raider Trilogy, once the game is loaded you may quit and enter Home to be rewarded with the items.</th>
+    </tr>
+   <tr>
+        <th>Viking Thrail (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171032598-132827f9-2d78-45a2-94e7-329f3997947d.png"/></td>
+        <th>No information available on this item.</th>
+    </tr>
+</table>
 
 - Top Spin 4
 
