@@ -12,7 +12,7 @@
         <th>Description:</th>
     </tr>
     <tr>
-        <th>"About a Blob" Men's Tee/th>
+        <th>"About a Blob" Men's Tee</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/170847097-20ee99d7-cb98-4ba8-90fa-49915c8fd099.png"/></td>
         <th>How to unlock: Complete Part 1 of the Story mode. Reward Space/Game: About a Blob.</th>
     </tr>
@@ -114,14 +114,86 @@
     </tr>
 </table>
 
-![2-228x228](https://user-images.githubusercontent.com/67494727/171018637-709fca4b-f432-40ed-98a8-85e2e8efe57b.png)
-
-
 - Crazy Taxi
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Axel's Hawaiian Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171019513-f3034022-f362-4ae9-a5f3-362d0fa846df.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play on "Crazy Taxi".</th>
+    </tr>
+   <tr>
+        <th>Axel's Hawaiian Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171019553-501c564b-a0b1-4743-9c6b-d7d8e7cf1fa3.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play on "Crazy Taxi".</th>
+    </tr>
+   <tr>
+        <th>Vintage Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171019599-b2f152c7-e4e9-42cd-ba6f-b2e53c9a0edc.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play on "Crazy Taxi".</th>
+    </tr>
+   <tr>
+        <th>Vintage Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171019654-2136003a-fd7f-452d-9df2-70118b19b98c.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play on "Crazy Taxi".</th>
+    </tr>
+</table>
+
 
 - DC Universe Online
 
+<div align="center">
+<table>
+   <tr>
+        <th>DC Universe Online Mask: Inspired by BATMAN (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171019944-027a6861-7483-4d94-99fb-36f0068a025b.png"/></td>
+        <th>How to unlock: Available whilst you are subscribed to DC Universe Online on PSN.</th>
+    </tr>
+   <tr>
+        <th>DC Universe Online Mask: Inspired by BATMAN (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171020026-78400f0b-3d75-4bb0-99ed-29c7b5c6e39d.png"/></td>
+        <th>How to unlock: Available whilst you are subscribed to DC Universe Online on PSN.</th>
+    </tr>
+</table>
+
 - Darksiders
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Ruin Mask (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171020858-479a2d18-106e-48a6-a6da-2b8cedc38d30.png"/></td>
+        <th>How to unlock: Darksiders from select stores to be sent a redeem code for a Male & Female Darksiders Ruin Mask.</th>
+    </tr>
+   <tr>
+        <th>Ruin Mask (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171020858-479a2d18-106e-48a6-a6da-2b8cedc38d30.png"/></td>
+        <th>How to unlock: Darksiders from select stores to be sent a redeem code for a Male & Female Darksiders Ruin Mask.</th>
+    </tr>
+   <tr>
+        <th>WAR's Armour (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171020746-595fc945-04e9-4b7a-8fea-606ac8a04af5.png"/></td>
+        <th>How to unlock: Pre-order Darksiders from select stores to be sent a redeem code for a Darksiders War's Armour outfit.</th>
+    </tr>
+   <tr>
+        <th>WAR's Armour (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171020800-24148935-ccfa-4da8-b07e-26a9f137097a.png"/></td>
+        <th>How to unlock: Pre-order Darksiders from select stores to be sent a redeem code for a Darksiders War's Armour outfit.</th>
+    </tr>
+</table>
+
+
 
 - Dead to Rights Retribution
 
