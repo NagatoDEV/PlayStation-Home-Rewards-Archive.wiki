@@ -363,7 +363,7 @@
         <th>How to unlock: Download & Play the Space Ace game from the PSN Store.</th>
         <th>Appliances.</th>
     </tr>
-
+</table>
 - Space Channel 5 Part 2
 
 - Spelunker
