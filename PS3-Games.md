@@ -145,7 +145,6 @@
     </tr>
 </table>
 
-
 - DC Universe Online
 
 <div align="center">
@@ -207,6 +206,17 @@
 
 - MAG
 
+<div align="center">
+<table>
+   <tr>
+        <th>SVER MAG Personal Apartment</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171024358-9bc4e917-a270-435b-9323-ae91caa0a6ec.png"/></td>
+        <th>How to unlock: Pre-order MAG from Amazon.com to be sent a redeem code.</th>
+    </tr>
+</table>
+
+
+
 - Magic The Gathering
 
 - Mega Man 10
@@ -225,7 +235,39 @@
 
 - Sonic Adventure
 
+
+
 - Sonic Adventure 2
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>2G Vintage Sonic Tee (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171023568-99a910e1-1e41-446b-8e7f-bda36ce04738.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play.</th>
+    </tr>
+   <tr>
+        <th>2G Vintage Sonic Tee (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171023528-e3c4e1b0-375a-4968-bc39-bd6c34d18979.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play.</th>
+    </tr>
+   <tr>
+        <th>Sonic's 2G Hi-Speed Shoes (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171023483-17bf29fc-ec30-4499-b30a-c1a540ac24c2.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play.</th>
+    </tr>
+   <tr>
+        <th>Sonic's 2G Hi-Speed Shoes (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171023435-973a06fa-b95e-43ab-9f89-a3ceca412732.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play.</th>
+    </tr>
+</table>
+
 
 - Space Ace
 
@@ -250,6 +292,21 @@
 - Tomb Raider Trilogy
 
 - Top Spin 4
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>"Tennis Umpire</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171024018-2d243f10-0e52-4759-b68d-fee10fac0c9c.png"/></td>
+        <th>How to unlock: Pre-order Top Spin 4 from BestBuy.com.</th>
+        <th>Appliances</th>
+    </tr>
+</table>
 
 - White Knight Chronicles
 
