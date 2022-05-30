@@ -235,7 +235,7 @@
         <th>Furniture Type:</th>
     </tr>
     <tr>
-        <th>SEGA Bass Fishing Trophy Plaque/th>
+        <th>SEGA Bass Fishing Trophy Plaque</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171030593-6725279e-3a6d-482c-8112-f04206457be2.png"/></td>
         <th>How to unlock: Rewarded for 10 hours of game play.</th>
         <th>Wall Hangings.</th>
