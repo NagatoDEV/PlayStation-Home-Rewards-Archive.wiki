@@ -350,6 +350,20 @@
 
 - Space Ace
 
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>Space Ace Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171052009-4bc66ca1-f6d1-4d7e-ba2c-d0b14501b5c5.png"/></td>
+        <th>How to unlock: Download & Play the Space Ace game from the PSN Store.</th>
+        <th>Appliances.</th>
+    </tr>
+
 - Space Channel 5 Part 2
 
 - Spelunker
