@@ -63,3 +63,122 @@
     </tr>
 </table>
 
+- Buzz Quiz World
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>"Buzz Brain of Chair/th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171016366-666d4e9f-08b4-4e76-9245-9b0f3861e95b.png"/></td>
+        <th>How to unlock: Finalists of the Buzz Brain of: competition where awarded a "Buzz Brain of chair".</th>
+        <th>Chairs</th>
+    </tr>
+   <tr>
+        <th>"Buzz Quiz World - Bonsai Tree</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171017817-76a76386-20d5-4b53-b251-02e4a250d083.png"/></td>
+        <th>How to unlock: Not Applicable.</th>
+        <th>Ornaments</th>
+    </tr>
+   <tr>
+        <th>"Buzz Quiz World - Bubbly</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171016958-4d21bd6f-a008-458c-b52e-30493cb3a2aa.png"/></td>
+        <th>How to unlock: Not Applicable.</th>
+        <th>Ornaments</th>
+    </tr>
+   <tr>
+        <th>Buzz Quiz World - Russian Doll</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171016891-6628a0b1-f62f-4530-95af-1f6028b68df8.png"/></td>
+        <th>How to unlock: Not Applicable.</th>
+        <th>Ornaments</th>
+    </tr>
+</table>
+
+- Castlevania - Lords of Shadow
+
+<div align="center">
+<table>
+   <tr>
+        <th>Castlevania T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171018537-64d39f9a-7371-4c22-b99b-f0d3a3e4f3f3.png"/></td>
+        <th>How to unlock: Download the 'Castlevania Lord of Shadow' Game demo from the PSN Store.</th>
+    </tr>
+   <tr>
+        <th>Castlevania T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171018637-709fca4b-f432-40ed-98a8-85e2e8efe57b.png"/></td>
+        <th>How to unlock: Download the 'Castlevania Lord of Shadow' Game demo from the PSN Store.</th>
+    </tr>
+</table>
+
+![2-228x228](https://user-images.githubusercontent.com/67494727/171018637-709fca4b-f432-40ed-98a8-85e2e8efe57b.png)
+
+
+- Crazy Taxi
+
+- DC Universe Online
+
+- Darksiders
+
+- Dead to Rights Retribution
+
+- Disgaea 3
+
+- Dragons Lair
+
+- Fast Draw Showdown
+
+- ibb and obb
+
+- MAG
+
+- Magic The Gathering
+
+- Mega Man 10
+
+- Namco Museum Essentials
+
+- PixelJunk Shooter
+
+- PixelJunk Shooter 2
+
+- Red Dead Redemption
+
+- Sega Bass Fishing
+
+- Singstar
+
+- Sonic Adventure
+
+- Sonic Adventure 2
+
+- Space Ace
+
+- Space Channel 5 Part 2
+
+- Spelunker
+
+- Street Fighter 4
+
+- Super Street Fighter 4
+
+- Tekken 6
+
+- Tekken Hybrid Limited Edition
+
+- The House of The Dead 3
+
+- The House of the Dead 4
+
+- Time Crisis: Razing Storm
+
+- Tomb Raider Trilogy
+
+- Top Spin 4
+
+- White Knight Chronicles
+
+
