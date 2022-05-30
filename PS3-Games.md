@@ -233,9 +233,66 @@
 
 - Singstar
 
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Cahtterboxes T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171026427-79c8270c-50b0-4f9a-965d-f977745425e9.png"/></td>
+        <th>How to unlock: Unlock the SingStar game Trophy "Chatter boxes" by posting a comment on another players profile page to be awarded with the Male Chatterboxes T-shirt.</th>
+    </tr>
+   <tr>
+        <th>It's Good To Share T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171026335-4bfe50cf-7a43-45c5-99ea-b8e0e8103383.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play on "Crazy Taxi".</th>
+    </tr>
+   <tr>
+        <th>Super Singer T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171026153-aac52e91-8ebe-43c0-ac56-663ad418402e.png"/></td>
+        <th>How to unlock: Unlock the SingStar game Trophy "Super Singer Bronze" By getting a score of over 9000 on 5 different songs on easy to be awarded with the Male Super Singer T-shirt.</th>
+    </tr>
+   <tr>
+        <th>Window Shopper T-Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171026044-e5a4ecc2-4c37-41f3-87e8-a1b0600a2071.png"/></td>
+        <th>How to unlock: Unlock the SingStar game Trophy "window Shopper" by making a visit to the SingStore to be awarded with the Female Window Shopper T-shirt.</th>
+    </tr>
+</table>
+
+
 - Sonic Adventure
 
-
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Sonic's Hi-Speed Shoes (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171027411-0cf2463a-3936-469b-a8c3-af436b185499.png"/></td>
+        <th>How to unlock: Clock up 10 hours of gameplay time on a game save file, note you will be rewards on loading the game save file on game start up.</th>
+    </tr>
+   <tr>
+        <th>Sonic's Hi-Speed Shoes (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171027377-3cc5528e-5ae9-4ede-8cdb-29622a290411.png"/></td>
+        <th>How to unlock: Clock up 10 hours of gameplay time on a game save file, note you will be rewards on loading the game save file on game start up.</th>
+    </tr>
+   <tr>
+        <th>Vintage Sonic T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171027167-f6effa0e-1009-40ff-b075-3167cab4f733.png"/></td>
+        <th>How to unlock: Clock up 5 hours of gameplay time on a game save file, note you will be rewards on loading the game save file on game start up.</th>
+    </tr>
+   <tr>
+        <th>Vintage Sonic T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171027136-d7f6cee8-247d-4d92-ace7-b7a1dfdf4b86.png"/></td>
+        <th>How to unlock: Clock up 5 hours of gameplay time on a game save file, note you will be rewards on loading the game save file on game start up.</th>
+    </tr>
+</table>
 
 - Sonic Adventure 2
 
