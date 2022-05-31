@@ -73,19 +73,19 @@
         <th>Furniture Type:</th>
     </tr>
     <tr>
-        <th>"Buzz Brain of Chair/th>
+        <th>Buzz Brain of Chair</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171016366-666d4e9f-08b4-4e76-9245-9b0f3861e95b.png"/></td>
         <th>How to unlock: Finalists of the Buzz Brain of: competition where awarded a "Buzz Brain of chair".</th>
         <th>Chairs</th>
     </tr>
    <tr>
-        <th>"Buzz Quiz World - Bonsai Tree</th>
+        <th>Buzz Quiz World - Bonsai Tree</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171017817-76a76386-20d5-4b53-b251-02e4a250d083.png"/></td>
         <th>How to unlock: Not Applicable.</th>
         <th>Ornaments</th>
     </tr>
    <tr>
-        <th>"Buzz Quiz World - Bubbly</th>
+        <th>Buzz Quiz World - Bubbly</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171016958-4d21bd6f-a008-458c-b52e-30493cb3a2aa.png"/></td>
         <th>How to unlock: Not Applicable.</th>
         <th>Ornaments</th>
@@ -374,7 +374,108 @@
 
 - Tekken 6
 
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+   <tr>
+        <th>Jin Kazama Long Sleeve Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171202721-44602588-c2e9-4545-a132-1e1ec393e49d.png"/></td>
+        <th>Beat Azazel's Temple, Central Corridor in Scenario Campaign.</th>
+        <th>
+    <tr>
+    <tr>
+        <th>Jin Kazama Long Sleeve Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171202521-5b29544e-398b-4184-a412-596eb5ebd592.png"/></td>
+        <th>How to unlock: Beat G Corporation, Millennium Tower Heliport in Scenario Campaign.</th>
+        <th>
+    <tr>
+        <th>Kazuya Mishima Gloves (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171201875-8899be3b-b5d1-482c-adc7-d00d2b13de18.png"/></td>
+        <th>How to unlock: Beat G Corporation, Millennium Tower Heliport in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Kazuya Mishima Gloves (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171201875-8899be3b-b5d1-482c-adc7-d00d2b13de18.png"/></td>
+        <th>How to unlock: Beat G Corporation, Millennium Tower Heliport in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>Tekken 6 Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171199497-e7690406-323a-4951-a263-5f65bad417e2.png"/></td>
+        <th>How to unlock: Beat Arcade Battle in offline mode to unlock a Tekken 6 Arcade Cabinet.</th>
+        <th>Appliance</th>
+    </tr>
+    <tr>
+        <th>Tekken 6 Crystal T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171200031-e8463ddd-3afd-479a-899c-83f2c00ac588.png"/></td>
+        <th>How to unlock: Beat Mishima Estate in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>Tekken 6 Crystal T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171197467-d443b4f4-f54f-45da-b93e-1f75a0c93f20.png"/></td>
+        <th>How to unlock: Beat Mishima Estate in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>Tekken 6 Logo T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171199161-f8046223-27fb-46b9-a00c-9f731c784314.png"/></td>
+        <th>How to unlock: Beat Container Terminal 7 in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>TEKKEN 6 Logo T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171195968-d73953cd-aab8-4231-91e7-7cd6b3054dbe.png"/></td>
+        <th>How to unlock: Beat Container Terminal 7 in Scenario Campaign.</th>
+        <th>Null.</th>
+    </tr>
+</table>
+
 - Tekken Hybrid Limited Edition
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+   <tr>
+        <th>I <3 Tekken T-Shirt: FEMALE</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171195075-f2480e90-cc9f-4187-91f1-c06fd8d2be33.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>I <3 Tekken T-Shirt: MALE</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171195257-bea9e5f1-d94d-48ca-9236-9a0548f2ffad.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>Full-Body Suit - ALISA</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171193811-3ddc1e77-5e10-4d91-be25-cdaeaa7644c6.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>NUll.</th>
+    </tr>
+   <tr>
+        <th>Full-Body Suit - XIAOYU</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171193369-2beeca81-ab9d-4c9b-8576-f3dc9b6091ac.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>TEKKEN Tag Tournament 2 Arcade Machine</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171192968-379a1a60-5735-441b-b02f-5bc3acc56be5.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Ornaments</th>
+    </tr>
+</table>
 
 - The House of The Dead 3
 
@@ -418,7 +519,7 @@
         <th>Furniture Type:</th>
     </tr>
     <tr>
-        <th>"Tennis Umpire</th>
+        <th>Tennis Umpire</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171024018-2d243f10-0e52-4759-b68d-fee10fac0c9c.png"/></td>
         <th>How to unlock: Pre-order Top Spin 4 from BestBuy.com.</th>
         <th>Appliances</th>
