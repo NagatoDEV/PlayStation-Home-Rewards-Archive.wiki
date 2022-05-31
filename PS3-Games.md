@@ -479,7 +479,37 @@
 
 - The House of The Dead 3
 
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>THE HOUSE OF THE DEAD 3 Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171290128-bd3f08df-53ec-4be6-8e69-39d2d5bd1362.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play (You need to save and reload the game after)</th>
+        <th>Oranaments.</th>
+    </tr>
+</table>
+
 - The House of the Dead 4
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>THE HOUSE OF THE DEAD 4 Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171290025-79fb8cd7-ba94-4e38-a888-6f8681e0c403.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play (You need to save and reload the game after)</th>
+        <th>Oranaments.</th>
+    </tr>
+</table>
 
 - Time Crisis: Razing Storm
 
