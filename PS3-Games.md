@@ -198,6 +198,22 @@
 
 - Dragons Lair
 
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>Dragons Lair Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171290669-2152835b-a2ca-48fa-8214-e8b16b753a8f.png"/></td>
+        <th>How to unlock: Play a game of Dragons Lair from the PSN Store and save your game, you be rewarded the next time you enter Home.</th>
+        <th>Oranaments.</th>
+    </tr>
+</table>
+
+
 - Fast Draw Showdown
 
 - ibb and obb
