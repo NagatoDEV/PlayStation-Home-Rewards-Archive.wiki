@@ -231,6 +231,45 @@
 
 - Magic The Gathering
 
+
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>Dragon Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171512408-7162518f-273c-4dba-8a65-184c2fd6adea.png"/></td>
+        <th>How to unlock: Complete the co-op mode.</th>
+        <th>Oranaments</th>
+    </tr>
+    <tr>
+        <th>Grinning Demon Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171512606-c10f0918-4903-442a-b8a0-48cc903927a5.png"/></td>
+        <th>How to unlock: Win 10 PlayStation Network matches.</th>
+        <th>Oranaments</th>
+    </tr>
+    <tr>
+        <th>Khalni Hydra Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513174-1f349c1d-1818-44d2-b036-182f96c1a368.png"/></td>
+        <th>How to unlock: Beat first co-op campaign duel.</th>
+        <th>Oranaments</th>
+    </tr>
+    <tr>
+        <th>Serra Angle Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513062-93349ce6-1f56-4418-bc2f-95712f4b6ceb.png"/></td>
+        <th>How to unlock: Complete campaign mode.</th>
+        <th>Oranaments</th>
+    </tr>
+        <th>Sphinx Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171512917-bd577906-158c-4292-b136-ef72cb7c3df6.png"/></td>
+        <th>How to unlock: Complete Challenge Mode.</th>
+        <th>Oranaments</th>
+    </tr>
+</table>
+
 - Mega Man 10
 
 - Namco Museum Essentials
