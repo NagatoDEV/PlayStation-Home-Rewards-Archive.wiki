@@ -231,7 +231,6 @@
 
 - Magic The Gathering
 
-
 <table>
     <tr>
         <th>Item:</th>
@@ -271,6 +270,56 @@
 </table>
 
 - Mega Man 10
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Bass T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513571-62e1a543-46b0-474e-b72e-7e0767f77ef0.png"/></td>
+        <th>How to unlock: Complete the game, playing as Bass.</th>
+    </tr>
+   <tr>
+        <th>Bass T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513613-4c1f0ec3-d60c-4003-b761-e9aaf25b1fa0.png"/></td>
+        <th>How to unlock: Complete the game, playing as Bass.</th>
+    </tr>
+   <tr>
+        <th>Black Mega Man & ProtoMan T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513827-9711e734-8b54-4c6a-b55b-a013bd3f9baa.png"/></td>
+        <th>How to unlock: Get a B Ranking in Challenge mode. (at least 75% completed).</th>
+    </tr>
+   <tr>
+        <th>MegaMan and Roll T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171513896-57b9325b-592f-4fd9-997e-703fc230dd42.png"/></td>
+        <th>How to unlock: Get a A Ranking in Challenge mode. (90% of the challenges completed).</th>
+    </tr>
+   <tr>
+        <th>MegaMan T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171514175-5e2ecf85-602d-40b9-88b5-887526a276cd.png"/></td>
+        <th>How to unlock: Complete the game, playing MegaMan.</th>
+    </tr>
+   <tr>
+        <th>MegaMan T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171514336-0cabb830-9753-4982-808e-f2f39c5aa503.png"/></td>
+        <th>How to unlock: Complete the game, playing MegaMan .</th
+    </tr>
+    <tr>
+        <th>ProtoMan T-shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171514534-11b4969c-b7f2-4d67-909a-c080aad7f156.png"/></td>
+        <th>How to unlock: Complete the game, playing ProtoMan T-shirt.</th>
+    </tr>
+    <tr>
+        <th>ProtoMan T-shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171514632-7d98e17a-8ae8-4916-a6f4-3ccd23c16e40.png"/></td>
+        <th>How to unlock: Complete the game, playing ProtoMan T-shirt.</th>
+    </tr>
+</table>
+
 
 - Namco Museum Essentials
 
