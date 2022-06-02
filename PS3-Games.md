@@ -218,6 +218,58 @@
 
 - ibb and obb
 
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>ibb Lamp</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171529703-696ff09f-6d27-4da7-b414-11718681d231.png"/></td>
+        <th>How to unlock: Find a secret level in ibb and obb.</th>
+        <th>Lights.</th>
+    </tr>
+    <tr>
+        <th>ibb Sweater (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171529894-a92789f8-46a9-4a0c-a087-d64f4df3e88c.png"/></td>
+        <th>Play ibb and obb (Full game or Demo) and then load Home.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Little ibb Dress (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171529974-e885a0f5-bbd9-4493-8a5a-2fe9c0bce3fd.png"/></td>
+        <th>Play ibb and obb (Full game or Demo) and then load Home.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Little obb Dress (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171530172-88fc8177-9335-49ee-97d0-6983306f9922.png"/></td>
+        <th>Play ibb and obb (Full game or Demo) and then load Home.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>obb Lamp</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171530246-f83d1c91-1d4a-48cd-a359-72debd18a9a1.png"/></td>
+        <th>How to unlock: Find a secret level in ibb and obb.</th>
+        <th>Lights.</th>
+    </tr>
+    <tr>
+        <th>obb Sweater (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171530405-225f3859-2b05-4359-912b-fbe1c8977ba3.png"/></td>
+        <th>Play ibb and obb (Full game or Demo) and then load Home.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>ubb Lamp</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171530564-dcf6a1d3-c4ef-4cb3-815d-a00d196329e2.png"/></td>
+        <th>How to unlock: Find ubb in ibb and obb game.</th>
+        <th>Lights.</th>
+    </tr>
+</table>
+
+
 - MAG
 
 <div align="center">
@@ -468,7 +520,37 @@
         <th>Appliances.</th>
     </tr>
 </table>
+
 - Space Channel 5 Part 2
+
+<div align="center">
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+    </tr>
+    <tr>
+        <th>Space Channel 5 Part 2 Pink T-Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171530759-d9e309e3-c352-4301-ac54-ec1b8cfc1521.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play on "Space Channel 5 Part 2".</th>
+    </tr>
+   <tr>
+        <th>Space Channel 5 Part 2 Pink T-Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171531714-fb474090-c3c3-464e-a6a7-1c6969e31721.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play on "Space Channel 5 Part 2".</th>
+    </tr>
+   <tr>
+        <th>Space Channel 5 Part 2 Purple T-Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171532398-c4a0adc7-e901-492f-b572-f15dbe258498.png"/></td>
+        <th>How to unlock: Rewarded for 5 hours of game play on "Space Channel 5 Part 2".</th>
+    </tr>
+   <tr>
+        <th>Space Channel 5 Part 2 Purple T-Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171532329-d0622176-d751-4011-b416-f7e5f76a57a8.png"/></td>
+        <th>How to unlock: Rewarded for 10 hours of game play on "Space Channel 5 Part 2".</th>
+    </tr>
+</table>
 
 - Spelunker
 
