@@ -744,4 +744,77 @@
 
 - White Knight Chronicles
 
-
+<table>
+    <tr>
+        <th>Item:</th>
+        <th>Icon:</th>
+        <th>Description:</th>
+        <th>Furniture Type:</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Body (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172085944-c9fec82b-65c1-4df4-bf0b-5fc4992aa1c3.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Body (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172085944-c9fec82b-65c1-4df4-bf0b-5fc4992aa1c3.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Feet (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086255-4a79afe7-43a6-43a6-9213-b3a93e27166a.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Feet (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086255-4a79afe7-43a6-43a6-9213-b3a93e27166a.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Hands (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086390-0021fec4-43a0-49f5-a77f-a05c666f8c48.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Hands (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086390-0021fec4-43a0-49f5-a77f-a05c666f8c48.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Helmet (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086496-bdcf767a-ecc7-4042-9ac0-abd051b3efca.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Legs (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086793-e1e07ce3-b511-4b67-bff0-493767233452.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Legs (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086793-e1e07ce3-b511-4b67-bff0-493767233452.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>White Knight Chronicles Helmet (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086496-bdcf767a-ecc7-4042-9ac0-abd051b3efca.png"/></td>
+        <th>How to unlock: Unlock the "Phibianacci's Diamond" Gold Trophy.</th>
+        <th>Null.</th>
+    </tr>
+   <tr>
+        <th>White Knight Chronicles Statue</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172086614-2dcf40cd-1d54-4879-821d-ac25e9e3245d.png"/></td>
+        <th>How to unlock: Play White Knight Chronicles and then login to Home with a White Knight Chronicles game save on your system.</th>
+        <th>Ornaments.</th>
+    </tr>
+</table>
