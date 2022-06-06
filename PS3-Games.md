@@ -382,25 +382,23 @@
         <th>Icon:</th>
         <th>Description:</th>
     </tr>
+   <tr>
+        <th>Namco Shorts: Male</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172250317-353ccf03-0b04-4f21-92ea-4ca4e8b2c147.png"/></td>
+        <th>How to unlock: Complete Stage 2 of Xevious.</th>
+        <th>Null.</th>
+    </tr>
     <tr>
-        <th>"About a Blob" Men's Tee</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/170847097-20ee99d7-cb98-4ba8-90fa-49915c8fd099.png"/></td>
-        <th>How to unlock: Complete Part 1 of the Story mode. Reward Space/Game: About a Blob.</th>
+        <th>Namco Shorts: Female</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172248526-b08c00ed-e8fd-4022-a665-c951b56fcc67.png"/></td>
+        <th>How to unlock: Complete Stage 2 of Galaga.</th>
+        <th>Null.</th>
     </tr>
    <tr>
-        <th>"NomNomNom" Men's Tee</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/170847076-ee7371d7-3a48-48ab-bfcc-010d32a1ffa7.png"/></td>
-        <th>How to unlock: Complete Part 2 of the Story mode. Reward Space/Game: About a Blob.</th>
-    </tr>
-   <tr>
-        <th>"Piano Puss" Women's Tee</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/170876699-09f53e0c-a90f-443c-b49a-5ad28e2ff97f.png"/></td>
-        <th>How to unlock: Complete Part 3 of the Story mode. Reward Space/Game: About a Blob.</th>
-    </tr>
-   <tr>
-        <th>?????</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/170876676-70f72738-78fd-4bfa-89c4-9e440d22559e.png"/></td>
-        <th>How to unlock: Complete Part 4 of the Story mode. Reward Space/Game: About a Blob.</th>
+        <th>Pac Man Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171193811-3ddc1e77-5e10-4d91-be25-cdaeaa7644c6.png"/></td>
+        <th>How to unlock: Eat all 4 ghosts on a single power pellet in Pac Man.</th>
+        <th>Appliances.</th>
     </tr>
 </table>
 
@@ -1002,23 +1000,16 @@
         <th>Description:</th>
         <th>Furniture Type:</th>
     </tr>
-   <tr>
-        <th>Namco Shorts: Male</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/172250317-353ccf03-0b04-4f21-92ea-4ca4e8b2c147.png"/></td>
-        <th>How to unlock: Complete Stage 2 of Xevious.</th>
+        <th>I <3 Tekken T-Shirt: FEMALE/<th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172251936-6772864b-1a30-41c4-a0b3-993422336f1b.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
         <th>Null.</th>
     </tr>
-    <tr>
-        <th>Namco Shorts: Female</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/172248526-b08c00ed-e8fd-4022-a665-c951b56fcc67.png"/></td>
-        <th>How to unlock: Complete Stage 2 of Galaga.</th>
-        <th>Null.</th>
     </tr>
-   <tr>
-        <th>Pac Man Arcade Cabinet</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/171193811-3ddc1e77-5e10-4d91-be25-cdaeaa7644c6.png"/></td>
-        <th>How to unlock: Eat all 4 ghosts on a single power pellet in Pac Man.</th>
-        <th>Appliances.</th>
+        <th>I <3 Tekken T-Shirt: MALE</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/171195257-bea9e5f1-d94d-48ca-9236-9a0548f2ffad.png"/></td>
+        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Null.</th>
     </tr>
    <tr>
         <th>Full-Body Suit - XIAOYU</th>
