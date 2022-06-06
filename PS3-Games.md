@@ -396,11 +396,93 @@
     </tr>
    <tr>
         <th>Pac Man Arcade Cabinet</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/171193811-3ddc1e77-5e10-4d91-be25-cdaeaa7644c6.png"/></td>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172252242-df1541a7-f139-4b27-8a34-2d499bd98c7d.png"/></tH>
         <th>How to unlock: Eat all 4 ghosts on a single power pellet in Pac Man.</th>
         <th>Appliances.</th>
     </tr>
+    <tr>
+        <th>Pac Man T-Shirt: Male</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172252378-264c0de3-deef-41db-a3c6-ca015d09725e.png"/></td>
+        <th>How to unlock: Complete all 8 Stamps in Pac Man.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Pac Man T-Shirt: Female</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172252740-9ed580c1-aa0f-49ce-846b-5587f3672b82.png"/></td>
+        <th>How to unlock: Complete all 8 Stamps in Pac Man.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Pac Man T-Shirt: Male</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172252378-264c0de3-deef-41db-a3c6-ca015d09725e.png"/></td>
+        <th>How to unlock: Eat the Cherry on Level 1 of Pac Man.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Pac Man T-Shirt: Female</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172253200-0084e294-f2dc-4cc9-abd4-f55a6e2a09d9.png"/></td>
+        <th>How to unlock: Eat the Cherry on Level 1 of Pac Man.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Pooka</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172253535-3dcb57bc-3d5d-41f6-a3ea-df6819acbd5e.png"/></td>
+        <th>How to unlock: Complete Level two on Dig Dug.</th>
+        <th>Ornaments.</th>
+    </tr>
+    <tr>
+        <th>Pooka Googles: (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172253724-49ffd6e7-9b23-4f16-8cd0-f15111486571.png"/></th>
+        <th>How to unlock: Complete 8 Stamps in Dig Dug.</th>
+        <th>Null</th>
+    </tr>
+    <tr>
+        <th>Pooka Hat: (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172253928-730f7632-a8cf-4a5c-a8ab-eaf30103542b.png"/></th>
+        <th>How to unlock: Eat a turnip on Level 2 of Dig Dug.</th>
+        <th>Null</th>
+    </tr>
+  <tr>
+        <th>Xevious Arcade Cabinet</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172254098-ab42df65-e5fb-4180-8045-ba1220b1d2d4.png"/></th>
+        <th>How to unlock: Find and uncover the "Special Flag" in Xevious.</th>
+        <th>Appliances.</th>
+    </tr>
+    <tr>
+        <th>Xevious Hat (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172254621-40b9e19e-4c70-467e-a4a9-df6dda90512b.png"/></th>
+        <th>How to unlock: Complete 8 Stamps in Xevious.</th>
+        <th>Null.</th>
+    </tr>
+     <tr>
+        <th>Xevious Resurrection</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172254098-ab42df65-e5fb-4180-8045-ba1220b1d2d4.png"/></th>
+        <th>How to unlock: Collect All Stamps for all games in Namco Museum Essentials.</th>
+        <th>Ornaments.</th>
+    </tr>
+    <tr>
+        <th>Xevious T-Shirt (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172254862-6540feb1-109d-42f9-920a-405f1997ff5e.png"/></th>
+        <th>How to unlock: Complete 4 Stamps in Xevious Resurrection.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Xevious T-Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172255101-274b415c-daa8-4c4b-b492-85d8789adcfa.png"/></th>
+        <th>How to unlock: Complete Level 1 of Xevious.</th>
+        <th>Null.</th>
+    </tr>
+    <tr>
+        <th>Xevious T-Shirt (Male)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172255101-274b415c-daa8-4c4b-b492-85d8789adcfa.png"/></th>
+
+
+
+        <th>How to unlock: Complete Level 1 of Xevious.</th>
+        <th>Null.</th>
+    </tr>
 </table>
+![25-228x228](https://user-images.githubusercontent.com/67494727/172255252-739c46c9-9856-41fd-9b1b-6a27bf21e69b.png)
 
 <!-- Batman -->
 
@@ -1005,7 +1087,7 @@
         <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
         <th>Null.</th>
     </tr>
-    </tr>
+    <tr>
         <th>I <3 Tekken T-Shirt: MALE</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171195257-bea9e5f1-d94d-48ca-9236-9a0548f2ffad.png"/></td>
         <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
