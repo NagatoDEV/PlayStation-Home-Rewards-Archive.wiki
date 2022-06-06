@@ -1003,22 +1003,22 @@
         <th>Furniture Type:</th>
     </tr>
    <tr>
-        <th>Namco Shorts: Female</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/171195075-f2480e90-cc9f-4187-91f1-c06fd8d2be33.png"/></td>
-        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Namco Shorts: Male</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172250317-353ccf03-0b04-4f21-92ea-4ca4e8b2c147.png"/></td>
+        <th>How to unlock: Complete Stage 2 of Xevious.</th>
         <th>Null.</th>
     </tr>
     <tr>
-        <th>I <3 Tekken T-Shirt: MALE</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/171195257-bea9e5f1-d94d-48ca-9236-9a0548f2ffad.png"/></td>
-        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
+        <th>Namco Shorts: Female</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172248526-b08c00ed-e8fd-4022-a665-c951b56fcc67.png"/></td>
+        <th>How to unlock: Complete Stage 2 of Galaga.</th>
         <th>Null.</th>
     </tr>
    <tr>
-        <th>Full-Body Suit - ALISA</th>
+        <th>Pac Man Arcade Cabinet</th>
         <th><img src="https://user-images.githubusercontent.com/67494727/171193811-3ddc1e77-5e10-4d91-be25-cdaeaa7644c6.png"/></td>
-        <th>How to unlock: Redeem code comes within the game packing of the PS3 Disk based game Tekken Hybrid Limited Edition.</th>
-        <th>NUll.</th>
+        <th>How to unlock: Eat all 4 ghosts on a single power pellet in Pac Man.</th>
+        <th>Appliances.</th>
     </tr>
    <tr>
         <th>Full-Body Suit - XIAOYU</th>
