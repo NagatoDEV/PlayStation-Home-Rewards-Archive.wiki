@@ -474,15 +474,17 @@
     </tr>
     <tr>
         <th>Xevious T-Shirt (Male)</th>
-        <th><img src="https://user-images.githubusercontent.com/67494727/172255101-274b415c-daa8-4c4b-b492-85d8789adcfa.png"/></th>
-
-
-
+        <th><img src="https://user-images.githubusercontent.com/67494727/172263768-92329887-666a-42d8-a788-64606f0763f5.png"/></th>
         <th>How to unlock: Complete Level 1 of Xevious.</th>
         <th>Null.</th>
     </tr>
+    <tr>
+        <th>Xevious T-Shirt & Bag (Female)</th>
+        <th><img src="https://user-images.githubusercontent.com/67494727/172263983-ed72b6d4-b1aa-4eca-8abb-4ea252fb2951.png"/></th>
+        <th>How to unlock: Complete all 8 Stamps in Xevious Resurrection.</th>
+        <th>Null.</t
+    </tr>
 </table>
-![25-228x228](https://user-images.githubusercontent.com/67494727/172255252-739c46c9-9856-41fd-9b1b-6a27bf21e69b.png)
 
 <!-- Batman -->
 
